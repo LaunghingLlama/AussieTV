@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.AussieTV" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
